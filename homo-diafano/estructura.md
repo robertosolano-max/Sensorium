@@ -18,6 +18,8 @@
 
 **Recortes y prioridades (palabras del autor, dictadas y sin editar):** «Creo que no sacrificaría otros contenidos. Digamos que del mundo griego quiero quedarme con Empédocles y Parménides principalmente, bueno, y lo de Eleusis y algo de lo pitagórico. El Ucupacha y Ion no son tan importantes como... No son importantes. El gnosticismo es periférico, solo se menciona, y filología griega como tal no es importante la filología, sino mitos, algunos de estos mitos o tradiciones mistéricas griegas y Atromantis, que sí pueden ser importantes, pero no estas otras.» Aplicado: salen *Aion* (cap. 2), el Uku Pacha (cap. 4) y la filología griega (cap. 5); el gnosticismo queda como mención (cap. 6); Parménides y lo pitagórico entran en el cap. 3.
 
+**Postura del libro ante las tradiciones (palabras del autor, dictadas y sin editar):** «No sé si un solo descenso, yo creo que sí, hubo un momento de flexión y a partir de ahí ha sido una progresión y un crecimiento como es la alquimia, uno no pasa del nigredo a descubrir oro sin pasar por diferentes fases, ¿verdad? Y no es lineal, hay retrocesos y otras tradiciones que no son necesariamente alquímicas que también aportan. Entonces no me quisiera casar con ninguna tradición, quiero ser agnóstico en ese sentido y proponer varias durante el libro, que permita al lector de explorar la que mejor le conviene o varias y combinarlas si es del caso.»
+
 ## Línea personal: anécdotas por época
 
 Decisión del autor: los capítulos centrales ya están definidos. Las anécdotas no son capítulos; son ejemplos de la transformación del autor en distintas épocas, que pueden abrir un capítulo o ilustrar su tema. Esta tabla solo ordena lo que el autor ya contó; la asignación a capítulos es provisional.
