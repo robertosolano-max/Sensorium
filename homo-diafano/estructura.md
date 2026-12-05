@@ -24,7 +24,7 @@
 
 ### Capítulo 5. La otra mitad de la semilla: Sofía, el Ánima y la emanación
 - **Ancla biográfica:** «Mis Brujas»: la abuela como Philia (el abrazo, la escucha y la piedra de Frank) y la madre como Pneuma y Ethos (amor con rigor, límites y disciplina), encarnando juntas una complexio oppositorum.
-- **Eje conceptual:** El rol de Sofía (Jokmá) en Proverbios 8 y en el libro deuterocanónico de la Sabiduría (7–10) y su desplazamiento por el Logos masculino. Perséfone, reina del inframundo que vuelve cada primavera, como figura de la sabiduría femenina que conoce el descenso. La lectura de Joseph Campbell sobre el nacimiento virginal y el contraste del griego bíblico: encarnación y sombra divina (gennaō, episkiazō) frente a emanación (aporrhoia, apaugasma).
+- **Eje conceptual:** El rol de Sofía (Jokmá) en Proverbios 8 y en el libro deuterocanónico de la Sabiduría (7–10) y su desplazamiento por el Logos masculino. Perséfone, reina del inframundo que vuelve cada primavera, como figura de la sabiduría femenina que conoce el descenso. Joseph Campbell, acotado a un solo concepto: el motivo mitológico del dios hijo de una virgen. Y el contraste del griego bíblico: encarnación y sombra divina (gennaō, episkiazō) frente a emanación (aporrhoia, apaugasma).
 - **Límites de esta lectura:** Distinguir la teología sapiencial bíblica de la noción psicológica del Ánima en Jung; dialogan, pero no son equivalentes.
 
 ### Capítulo 6. In stercore invenitur: Alquimia y los profetas de la sombra
