@@ -18,6 +18,24 @@
 
 **Recortes y prioridades (palabras del autor, dictadas y sin editar):** «Creo que no sacrificaría otros contenidos. Digamos que del mundo griego quiero quedarme con Empédocles y Parménides principalmente, bueno, y lo de Eleusis y algo de lo pitagórico. El Ucupacha y Ion no son tan importantes como... No son importantes. El gnosticismo es periférico, solo se menciona, y filología griega como tal no es importante la filología, sino mitos, algunos de estos mitos o tradiciones mistéricas griegas y Atromantis, que sí pueden ser importantes, pero no estas otras.» Aplicado: salen *Aion* (cap. 2), el Uku Pacha (cap. 4) y la filología griega (cap. 5); el gnosticismo queda como mención (cap. 6); Parménides y lo pitagórico entran en el cap. 3.
 
+## Línea personal: anécdotas por época
+
+Decisión del autor: los capítulos centrales ya están definidos. Las anécdotas no son capítulos; son ejemplos de la transformación del autor en distintas épocas, que pueden abrir un capítulo o ilustrar su tema. Esta tabla solo ordena lo que el autor ya contó; la asignación a capítulos es provisional.
+
+| Época | Anécdota | Etapa de la transformación | Capítulo posible |
+| --- | --- | --- | --- |
+| Años 80 | La fogata de Playas del Coco con el abuelo Carlos | La semilla | 3 (y prólogo) |
+| Colegio | Los almuerzos en casa de los abuelos: el taller del abuelo, la abuela como refugio, Frank | La otra mitad de la semilla | 4 y 5 |
+| 1983–2012 | Atleta y luego entrenador de varios países | La vida en el embudo | 1 |
+| 2012 | Londres, la oferta de Canadá, el embarazo de la esposa, la decisión de no irse, la gastritis que desaparece | La ceniza: el punto de decisión | 1 |
+| 2012 | Sensorium: un modelo empedocleo de entrenamiento basado en la percepción | Lo racional al servicio de conocerse | 3 |
+| 2013 | La fundación (hoy Forward Costa Rica), que empieza siendo en parte un embudo | La transición de casi una década | Por decidir (apertura de capítulo) |
+| 2018 | El título mundial Xterra de Rom Akerson | El éxito real, que no es lo único | 1 |
+| Segunda mitad de la vida | Los métodos del umbral, en primera persona | El descenso | 7 |
+| Por precisar | La sesión de imaginación activa y el dibujo | El beso de la sombra | 8 |
+| 2020 | El cello: *ars totum requirit hominem* | El arte que exige al ser humano entero | 9 (apertura) |
+| 2025 | Dejar la élite | El regreso | 9 |
+
 ## Parte I. La fractura
 
 ### Capítulo 1. Job sobre la ceniza y la sociedad del rendimiento
