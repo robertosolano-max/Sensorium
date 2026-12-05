@@ -6,6 +6,12 @@
 
 **Columna del libro (palabras del autor, sin editar):** «El embudo y el círculo. El círculo lo que denota es totalidad, es justamente esa integración con el mundo inconsciente, con ese conocimiento del inframundo para llevarlo al mundo consciente. El ofrecer una posibilidad circular en los programas y a lo social es justamente de que a las personas se les vea por su totalidad como seres humanos, por sus errores, sus defectos, sus sombras, y se les ofrezca oportunidades totales y no simplemente se premie el mérito en cada una de las etapas como lo haría un embudo. Ahí es donde se unen las dos.»
 
+**Notas del autor sobre la columna (palabras del autor, sin editar):**
+- *Gebser:* «Quiero que sea el mapa, y la quinta fase de la consciencia (integración) es parecida a la conjunción de los opuestos o de la sobra, ya que son parte el insociable arcaico, mágico y mítico.»
+- *El mérito:* «Quitaría el mérito y la sustituiría por esfuerzo honesto.» (Aplicado en el prólogo, sección 3.)
+- *Respuesta al lector de alto rendimiento:* «Un atleta de alto rendimiento también puede ser integral, no lo vuelve mediocre, puede alcanzar la excelencia, integrando su consciencia, ayudando a otros, inspirando, y devolviendo su elixir a la sociedad y comunidad.»
+- *La fundación:* «En 2014, luego de los Juegos Olímpicos de Londres, creé una fundación que tiene como filosofía ofrecer oportunidades de transformación humana a través del deporte, el arte y la educación, a través de una filosofía circular del viaje del héroe, y no del embudo, validando mi tesis y proyectando mi transformación personal en una iniciativa social» (www.fwdcostarica.com).
+
 ## Parte I. La fractura
 
 ### Capítulo 1. Job sobre la ceniza y la sociedad del rendimiento
@@ -56,6 +62,6 @@
 ## Parte IV. El retorno a la fogata
 
 ### Capítulo 9. El Homo Diáfano: Habitar el tiempo y los rituales cotidianos
-- **Ancla biográfica:** El regreso a lo sencillo: la esposa como heredera de los rituales familiares, la mesa compartida y la decisión de vivir más liviano fuera de la tiranía del rendimiento. Y una forma nueva de entrenar, fuera del embudo: el atleta como ser humano y no como producto.
+- **Ancla biográfica:** El regreso a lo sencillo: la esposa como heredera de los rituales familiares, la mesa compartida y la decisión de vivir más liviano fuera de la tiranía del rendimiento. Y una forma nueva de entrenar, fuera del embudo: el atleta como ser humano y no como producto. La fundación (FWD Costa Rica) como proyección social de esa transformación: deporte, arte y educación con una filosofía circular del viaje del héroe. Pendiente: año y nombre exactos.
 - **Eje conceptual:** Síntesis final entre Gebser, Jung y Kingsley (*Catafalque*): el paso del Übermensch nietzscheano al Homo Diáfano. Por qué toda katábasis solo se valida en la superficie, en la calidad del contacto con los otros, con la naturaleza y con uno mismo.
 - **Límites de esta lectura:** La síntesis es del autor, no de Gebser, Jung ni Kingsley. Kingsley, en *Catafalque*, desconfía justamente de usar a Jung para mejorar la propia vida, y este capítulo debe responderle en lugar de usarlo como respaldo. «Homo Diáfano» es una expresión propia, construida a partir de la diafanidad de Gebser, y la lectura del superhombre de Nietzsche aquí es necesariamente simplificada.

@@ -46,7 +46,7 @@ Durante el colegio almorzaba en casa de mis abuelos casi todos los días. Eran a
 
 Una piedra cuadrangular de la entrada siempre me recordó su bondad: allí se sentaba Frank, un desconocido al que alimentaba cuando lo necesitaba y con quien conversaba de la dureza de la vida.
 
-Mi madre, de quien heredé, como todos heredamos de nuestras madres, las mitocondrias, esas organelas que, si se me permite la metáfora, guardan el aliento de la vida o Pneuma, me dio la otra mitad. También era amor, pero amor con rigor. Las reglas, la justicia, el mérito, la disciplina, la búsqueda de la excelencia y de la integridad, siempre con cuidado y apoyo. Si mi abuela era el refugio, mi madre era la fuerza creadora del Ethos, esa fuerza que forma el carácter mediante el hábito.
+Mi madre, de quien heredé, como todos heredamos de nuestras madres, las mitocondrias, esas organelas que, si se me permite la metáfora, guardan el aliento de la vida o Pneuma, me dio la otra mitad. También era amor, pero amor con rigor. Las reglas, la justicia, el esfuerzo honesto, la disciplina, la búsqueda de la excelencia y de la integridad, siempre con cuidado y apoyo. Si mi abuela era el refugio, mi madre era la fuerza creadora del Ethos, esa fuerza que forma el carácter mediante el hábito.
 
 Entre las dos aprendí que lo femenino no es solo ternura y suavidad: también es estructura, límite y exigencia, cualidades en tensión creativa. Ellas también eran una *complexio oppositorum*: la unión de los opuestos.
 
