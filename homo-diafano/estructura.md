@@ -1,14 +1,18 @@
 # El homo-diáfano: Estructura general del libro
 
+**Tesis:** Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el homo diáfano.
+
 ## Parte I. La fractura
 
 ### Capítulo 1. Job sobre la ceniza y la sociedad del rendimiento
 - **Ancla biográfica:** Una vida dedicada al rendimiento: primero como atleta y luego como entrenador olímpico de triatlón para varios países, con un campeón olímpico entre sus atletas. Después de los triunfos y las derrotas llega la decepción. El sistema convierte a los atletas en productos y los vuelve narcisistas, y las redes sociales lo agravan. Los atletas sí crecen como personas, pero el sistema los cosifica y ellos se creen el cuento: funciona como un embudo de conversión y no como un ciclo donde todos ganan. La pregunta que queda es si vale la pena el esfuerzo de una medalla cuando no transforma al ser humano en sus valores. Esa es la ceniza del autor: no una pérdida como la de Job, sino el derrumbe del sentido de una vida entera.
 - **Eje conceptual:** La autoexplotación y la anestesia algorítmica (Byung-Chul Han y la caverna de Platón). El arquetipo de Job sobre la ceniza y el estercolero (*sterquilinium*), y su pregunta en el capítulo 28 leída junto a *El secreto de la Flor de Oro*: el error de buscar la sabiduría afuera, en *shishen* (la mente discursiva).
+- **Límites de esta lectura:** El diagnóstico de Han es un ensayo filosófico, no un estudio sociológico con datos. La decepción del autor con el alto rendimiento es la mirada de un entrenador, no la de todos los atletas. Y su ceniza no se compara con la de Job, que perdió hijos, salud y bienes: el arquetipo ilumina la experiencia sin igualarlas. Leer Job junto a la *Flor de Oro* une dos tradiciones que nunca se conocieron.
 
 ### Capítulo 2. El mapa de la consciencia: De la polaridad al dualismo
 - **Ancla biográfica:** El choque cotidiano entre la mente analítica que resuelve el mundo profesional y la intuición de que algo esencial se fracturó en el camino.
 - **Eje conceptual:** Las cinco estructuras de *Origen y presente* de Jean Gebser (Arcaica, Mágica, Mítica, Mental e Integral) y el agotamiento de la estructura Mental deficiente. Cómo la polaridad complementaria se degradó en dualismo rígido (luz arriba, oscuridad abajo). El marco de Jung en *Aion* (los dos peces de Piscis) y por qué el horizonte no es la nostalgia, sino la diafanidad.
+- **Límites de esta lectura:** Las estructuras de Gebser son un mapa fenomenológico, no una historia verificada de la humanidad, y no deben leerse como una escala en la que unos pueblos están más arriba que otros. El marco astrológico de los dos peces en *Aion* es especulativo incluso dentro de la obra de Jung.
 
 ## Parte II. Las puertas del descenso
 
@@ -37,13 +41,16 @@
 ### Capítulo 7. Las tecnologías del umbral: Tradiciones sagradas, ciencia y riesgos
 - **Ancla biográfica:** La exploración práctica, en la segunda mitad de la vida, de métodos ancestrales para acceder a estados no ordinarios de consciencia, contada en primera persona. Y el entrenamiento de resistencia releído como ritual: el ritmo, el cuerpo y el agotamiento también abren estados no ordinarios, como la estructura mágica de Gebser que sigue viva.
 - **Eje conceptual:** El foco principal es la descripción de los métodos como tradiciones sagradas de descenso y quietud: incubación en oscuridad, meditación profunda, respiración, imaginación activa (que se desarrolla en el capítulo 8), cantos/música y plantas maestras. La evidencia científica se integra según su nivel: emergente en la psilocibina para la depresión; preliminar y débil en la respiración holotrópica (técnica moderna, de los Grof). Cierre con riesgos reales, contraindicaciones y trampas del ego espiritual (inflación, evasión, uso sin contención ni integración).
+- **Límites de esta lectura:** La experiencia del autor no es una recomendación ni una guía clínica. La legalidad de algunas prácticas cambia de un país a otro, y varios métodos pertenecen a comunidades con su propio contexto y sus propias reglas. Leer el entrenamiento de resistencia como ritual es una interpretación del autor, no un hallazgo establecido.
 
 ### Capítulo 8. El beso de la sombra: Imaginación activa y el corazón perdido
 - **Ancla biográfica:** Como fruto del propio descenso, la sesión de imaginación activa y el análisis directo del dibujo original: la figura de luz (temenos) con el corazón vacío y la sombra que emerge del mar sosteniéndolo rojo y vivo.
 - **Eje conceptual:** La imaginación activa de Jung, el trabajo con la Sombra y la complexio oppositorum. Por qué aquello que tememos o reprimimos no viene a quitarnos nada, sino a devolvernos lo que nos falta.
+- **Límites de esta lectura:** El autor interpreta su propio dibujo, con el riesgo de proyectar en él lo que quiere ver. En Jung, la imaginación activa se practicaba casi siempre acompañada por un analista; hacerla a solas tiene límites y riesgos.
 
 ## Parte IV. El retorno a la fogata
 
 ### Capítulo 9. El Homo Diáfano: Habitar el tiempo y los rituales cotidianos
 - **Ancla biográfica:** El regreso a lo sencillo: la esposa como heredera de los rituales familiares, la mesa compartida y la decisión de vivir más liviano fuera de la tiranía del rendimiento. Y una forma nueva de entrenar, fuera del embudo: el atleta como ser humano y no como producto.
 - **Eje conceptual:** Síntesis final entre Gebser, Jung y Kingsley (*Catafalque*): el paso del Übermensch nietzscheano al Homo Diáfano. Por qué toda katábasis solo se valida en la superficie, en la calidad del contacto con los otros, con la naturaleza y con uno mismo.
+- **Límites de esta lectura:** La síntesis es del autor, no de Gebser, Jung ni Kingsley. Kingsley, en *Catafalque*, desconfía justamente de usar a Jung para mejorar la propia vida, y este capítulo debe responderle en lugar de usarlo como respaldo. «Homo diáfano» es una expresión propia, construida a partir de la diafanidad de Gebser, y la lectura del superhombre de Nietzsche aquí es necesariamente simplificada.

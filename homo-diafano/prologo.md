@@ -12,6 +12,8 @@ Lo que no sabíamos, y lo que hoy quiero creer, es que el viejo maestro, don Car
 
 Muchos años después, leyendo a Empédocles, reconocí la receta y los ingredientes que utilizó durante esas noches de verano. El iatromantis iniciador, con el fuego como protagonista, el agua inconsciente del mar, la tierra arenosa y el viento que Bóreas empujaba desde el norte: la cuaternidad de elementos se juntaba con las fuerzas del amor y la discordia, y marcarían nuestros destinos por el resto de la eternidad.
 
+Este libro cuenta cómo germinó esa semilla y lo que me enseñó. Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el homo diáfano.
+
 ## 2. Lo que entendí después de los cuarenta
 
 Como todo proceso biológico, la semilla tardó varias décadas en germinar. Antes hubo una vida dedicada al rendimiento físico y mental, como la de cualquier hijo de mi generación, en una sociedad volcada a la productividad, que Byung-Chul Han llama sociedad del rendimiento, donde cada individuo se convierte en explotador de sí mismo, y también paliativa, porque huye de todo dolor. Vivimos anestesiados por la proyección de una realidad virtual generada por algoritmos, más cercana a la caverna que narraba Platón que a una experiencia genuina, de las que invitan a la totalidad y a la unidad.
