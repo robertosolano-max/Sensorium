@@ -34,7 +34,7 @@ Personaje ficticio, nadadora, seguida en cuatro niveles. En cada uno, qué pasa 
 
 **Frase clave:** «En un ciclo, nadie sale con las manos vacías.»
 
-**Uso posible en el libro:** Valeria sirve para el lector general, pero el libro pide los casos reales que vio el autor (anonimizados): atletas cosificados que «se creen el cuento», el narcisismo que alimentan las redes. Valeria es el embudo visto desde fuera; el capítulo 1 necesita el embudo visto desde dentro.
+**Uso posible en el libro:** Valeria muestra el embudo desde fuera y es ficticia. El capítulo 1 lo complementa sin hablar negativamente del éxito de los atletas: el éxito es real y valioso, pero no es lo único ni llena tanto como promete la sociedad del rendimiento. Otros ejemplos vendrán de Byung-Chul Han y de Ernesto Sabato (*Hombres y engranajes*), para mostrar que el embudo no es solo del deporte.
 
 ## 4. La evidencia: el embudo se equivoca
 
@@ -76,7 +76,7 @@ Línea de vida 1983–2026, en dos órbitas:
 ## 7. Diferencias que hay que cuidar entre la charla y el libro
 
 1. **Tono.** La charla es propositiva y se dirige a quienes planifican el deporte («No traigo una propuesta. Traigo una forma de mirar»). El libro parte de una herida: la decepción del autor. El capítulo 1 debe contar la caída antes de ofrecer el círculo.
-2. **«Campeón olímpico».** La línea de vida habla de «primera atleta olímpica» (2000), Juegos de Londres (2012) y un campeón mundial de Xterra (2018). En la estructura del libro dice «con un campeón olímpico entre sus atletas». Hay que verificar el dato exacto antes de escribirlo.
+2. **Logros de los atletas (resuelto).** El dato exacto es un campeón mundial de triatlón Xterra, Rom Akerson (2018), además de atletas olímpicos. Así quedó en la estructura.
 3. **Castaneda.** Si «mirar y ver» pasa al libro, su fuente tiene un límite conocido: la veracidad etnográfica de los libros de Castaneda está muy cuestionada. Conviene usarlo como parábola, no como testimonio de una tradición indígena.
 4. **Las cifras.** La charla se apoya en estudios de un mismo grupo de autores; el libro debería citarlos con el mismo matiz que la charla ya reconoce.
 5. **Valeria es ficticia.** En el libro hay que decirlo, como en la charla.
