@@ -94,6 +94,7 @@ Decisión del autor: los capítulos centrales ya están definidos. Las anécdota
 - **Límites de esta lectura:** La experiencia del autor no es una recomendación ni una guía clínica. La legalidad de algunas prácticas cambia de un país a otro, y varios métodos pertenecen a comunidades con su propio contexto y sus propias reglas. Leer el entrenamiento de resistencia como ritual es una interpretación del autor, no un hallazgo establecido.
 
 ### Capítulo 8. El beso de la sombra: Imaginación activa y el corazón perdido
+- **Decisión del autor:** los capítulos 7 y 8 se mantienen separados: el 7 es el camino (los métodos) y el 8 es el encuentro (la sesión de imaginación activa y el dibujo).
 - **Ancla biográfica:** Como fruto del propio descenso, la sesión de imaginación activa y el análisis directo del dibujo original: la figura de luz (temenos) con el corazón vacío y la sombra que emerge del mar sosteniéndolo rojo y vivo.
 - **Eje conceptual:** La imaginación activa de Jung, el trabajo con la Sombra y la complexio oppositorum. Por qué aquello que tememos o reprimimos no viene a quitarnos nada, sino a devolvernos lo que nos falta.
 - **Cuándo ocurrió (palabras del autor, dictadas y sin editar):** «El de imaginación activa fue hace unos días, fue lo que me permitió, hace 5 días creo, después de ese, había tenido otras imágenes alquímicas antes que me venían llevando en este camino, pero este me permitió años de estudio y de experiencias decidirme finalmente a escribir.» (Dicho el 5 de diciembre de 2026.)
