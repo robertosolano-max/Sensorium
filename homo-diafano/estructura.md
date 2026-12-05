@@ -28,11 +28,12 @@ Decisión del autor: los capítulos centrales ya están definidos. Las anécdota
 | Colegio | Los almuerzos en casa de los abuelos: el taller del abuelo, la abuela como refugio, Frank | La otra mitad de la semilla | 4 y 5 |
 | 1983–2012 | Atleta y luego entrenador de varios países | La vida en el embudo | 1 |
 | 2012 | Londres, la oferta de Canadá, el embarazo de la esposa, la decisión de no irse, la gastritis que desaparece | La ceniza: el punto de decisión | 1 |
+| 2012 y años siguientes | El entrenador filósofo humanista en Londres, el atleta intuitivo de Estados Unidos, el exceso de datos y el giro hacia el modelo psicobiológico | Del análisis por partes a la totalidad | 2 |
 | 2012 | Sensorium: un modelo empedocleo de entrenamiento basado en la percepción | Lo racional al servicio de conocerse | 3 |
 | 2013 | La fundación (hoy Forward Costa Rica), que empieza siendo en parte un embudo | La transición de casi una década | Por decidir (apertura de capítulo) |
 | 2018 | El título mundial Xterra de Rom Akerson | El éxito real, que no es lo único | 1 |
 | Segunda mitad de la vida | Los métodos del umbral, en primera persona | El descenso | 7 |
-| Por precisar | La sesión de imaginación activa y el dibujo | El beso de la sombra | 8 |
+| 2026 (pocos días antes de empezar a escribir) | La sesión de imaginación activa y el dibujo, precedida por otras imágenes alquímicas; la decide a escribir el libro | El beso de la sombra | 8 (y prólogo) |
 | 2020 | El cello: *ars totum requirit hominem* | El arte que exige al ser humano entero | 9 (apertura) |
 | 2025 | Dejar la élite | El regreso | 9 |
 
@@ -50,6 +51,7 @@ Decisión del autor: los capítulos centrales ya están definidos. Las anécdota
 ### Capítulo 2. El mapa de la consciencia: De la polaridad al dualismo
 - **Ancla biográfica:** El choque cotidiano entre la mente analítica que resuelve el mundo profesional y la intuición de que algo esencial se fracturó en el camino.
 - **Eje conceptual:** Las cinco estructuras de *Origen y presente* de Jean Gebser (Arcaica, Mágica, Mítica, Mental e Integral) y el agotamiento de la estructura Mental deficiente. Cómo la polaridad complementaria se degradó en dualismo rígido (luz arriba, oscuridad abajo). La distinción entre mirar y ver (Carlos Castaneda, *Una realidad aparte*), usada como parábola. Por qué el horizonte no es la nostalgia, sino la diafanidad.
+- **Escena para el ancla (palabras del autor, dictadas y sin editar):** «Hay varias etapas. Un entrenador que era filósofo humanista y estaba conmigo en los Juegos Olímpicos de Londres y él entrenaba a un atleta. Los dos tuvimos resultados parecidos y yo era fisiólogo, que era lo que se suponía que ayudaba, y él lo hizo desde la filosofía y el humanismo. Entonces ahí me di cuenta que había otras formas. Y un atleta que tuve de Estados Unidos que era muy intuitivo y entrenaba muy intuitivamente, y algunos otros, y eso me ayudó mucho a entender que había una intuición muy importante, y el éxito de varios entrenadores, inclusive costarricenses, que no eran científicos y que habían sido exitosos. Yo mismo comencé a usar más esa intuición y me di cuenta que el exceso de datos que me daban las herramientas de los que yo había estudiado y trabajado durante tantos años más bien me confundían. Me daban demasiada información y tenía que simplificarla. Y cuando lo simplificaba y no tenía los recursos para analizar tantos datos, me di cuenta que habían formas que podía, y modelos como el psicobiológico, que podía captar información de las personas de su totalidad. No solo de los segmentos como lo hacía la ciencia. Entonces había que ver el problema desde una perspectiva de la totalidad, desde la fenomenología, no solo desde las partes. Y todo eso, digamos, duró varios años.»
 - **Límites de esta lectura:** Leer lo integral de Gebser como parecido a la conjunción de los opuestos de Jung es una lectura del autor: Gebser no habla de volver al inconsciente, sino de que todas las estructuras estén presentes y sean transparentes a la vez. Las estructuras de Gebser son un mapa fenomenológico, no una historia verificada de la humanidad, y no deben leerse como una escala en la que unos pueblos están más arriba que otros. Castaneda se cita como parábola y no como testimonio de una tradición indígena: la veracidad etnográfica de sus libros está muy cuestionada.
 
 ## Parte II. Las puertas del descenso
@@ -85,6 +87,7 @@ Decisión del autor: los capítulos centrales ya están definidos. Las anécdota
 ### Capítulo 8. El beso de la sombra: Imaginación activa y el corazón perdido
 - **Ancla biográfica:** Como fruto del propio descenso, la sesión de imaginación activa y el análisis directo del dibujo original: la figura de luz (temenos) con el corazón vacío y la sombra que emerge del mar sosteniéndolo rojo y vivo.
 - **Eje conceptual:** La imaginación activa de Jung, el trabajo con la Sombra y la complexio oppositorum. Por qué aquello que tememos o reprimimos no viene a quitarnos nada, sino a devolvernos lo que nos falta.
+- **Cuándo ocurrió (palabras del autor, dictadas y sin editar):** «El de imaginación activa fue hace unos días, fue lo que me permitió, hace 5 días creo, después de ese, había tenido otras imágenes alquímicas antes que me venían llevando en este camino, pero este me permitió años de estudio y de experiencias decidirme finalmente a escribir.» (Dicho el 5 de diciembre de 2026.)
 - **Límites de esta lectura:** El autor interpreta su propio dibujo, con el riesgo de proyectar en él lo que quiere ver. En Jung, la imaginación activa se practicaba casi siempre acompañada por un analista; hacerla a solas tiene límites y riesgos.
 
 ## Parte IV. El retorno a la fogata
