@@ -12,7 +12,7 @@ Cierre de las 17 decisiones de la revisión 3 (R1 a R3 y 1 a 14). Las decisiones
 
 ## 2. Preguntas abiertas
 
-- Capítulo 1: ¿el embudo se presenta como algo de la vida, no solo del deporte, dado que el lector es un buscador espiritual y no un lector deportivo? ¿Las cifras sobre juniors se quedan?
+- Capítulo 1: resuelto que el embudo es de la vida, no solo del deporte. Falta decidir si las cifras sobre juniors se quedan (hoy son opcionales).
 - ¿El equilibrio de los antepasados se refiere a su relación con la naturaleza o a sus vidas en general?
 - Libros hermanos para la ficha editorial (sugerencias para mirar: Kingsley, *En los lugares oscuros del saber*; James Hollis; Michael Pollan, *Cómo cambiar tu mente*).
 
