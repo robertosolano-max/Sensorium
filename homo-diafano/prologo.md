@@ -16,13 +16,13 @@ Muchos años después, leyendo a Empédocles, reconocí la receta y los ingredie
 
 Como todo proceso biológico, la semilla tardó varias décadas en germinar. Antes hubo una vida dedicada al rendimiento físico y mental, como la de cualquier hijo de mi generación, en una sociedad volcada a la productividad, que Byung-Chul Han llama sociedad del rendimiento, donde cada individuo se convierte en explotador de sí mismo, y también paliativa, porque huye de todo dolor. Vivimos anestesiados por la proyección de una realidad virtual generada por algoritmos, más cercana a la caverna que narraba Platón que a una experiencia genuina, de las que invitan a la totalidad y a la unidad.
 
-Presente y atento, en la segunda mitad de mi vida, luego de haber combinado y explorado algunos de los ingredientes de la receta de mi niñez, y a través de técnicas y métodos ancestrales (la respiración, la meditación, la oscuridad, el canto y, en contexto ritual, las plantas sagradas), algunos de ellos hoy estudiados por la ciencia, cuyos riesgos y beneficios exploro en el capítulo 8, he podido entender y experimentar las enseñanzas del abuelo Carlos.
+Presente y atento, en la segunda mitad de mi vida, luego de haber combinado y explorado algunos de los ingredientes de la receta de mi niñez, y a través de técnicas y métodos ancestrales (la respiración, la meditación, la oscuridad, el canto y, en contexto ritual, las plantas sagradas), algunos de ellos hoy estudiados por la ciencia, cuyos riesgos y beneficios exploro en el capítulo 7, he podido entender y experimentar las enseñanzas del abuelo Carlos.
 
 Las cenizas que el fuego de la fogata de mi niñez dejó impregnadas en mi cabello y mi consciencia son puentes que ahora me permiten registrar, por medio de estados de consciencia no ordinarios, que la realidad es más de lo que percibimos de forma ordinaria. Que hay maneras de acceder a otras partes de ella y su totalidad, y que lo que extraemos de allí sirve para algo muy concreto: vivir más livianos y conectar más con los otros, con la naturaleza y, sobre todo, con nosotros mismos.
 
 La luz que yo había buscado arriba, en las estrellas de Playas del Coco, no estaba solo arriba: también estaba abajo y adentro, como reza la tradición hermética: «como es arriba, es abajo».
 
-Tiempo después, luego de una sesión de imaginación activa, el método de Carl Jung para dejar que surjan espontáneamente del inconsciente imágenes con una gran carga emotiva y simbólica, y dialogar con ellas, dibujé una escena inefable. Una figura de luz con forma de huevo, un temenos o recinto sagrado donde se incuba la luz, se deja besar por una figura de sombra que viene del mar. La de luz tiene el corazón vacío; la de sombra lo sostiene, rojo y vivo, en la mano derecha. Varios hilos los unen. Lo analizo en el capítulo 3.
+Tiempo después, luego de una sesión de imaginación activa, el método de Carl Jung para dejar que surjan espontáneamente del inconsciente imágenes con una gran carga emotiva y simbólica, y dialogar con ellas, dibujé una escena inefable. Una figura de luz con forma de huevo, un temenos o recinto sagrado donde se incuba la luz, se deja besar por una figura de sombra que viene del mar. La de luz tiene el corazón vacío; la de sombra lo sostiene, rojo y vivo, en la mano derecha. Varios hilos los unen. Lo analizo en el capítulo 8.
 
 Lo menciono aquí porque fue la primera vez que entendí que la sombra no venía a quitarme nada, sino a devolverme algo precioso.
 
@@ -52,7 +52,7 @@ Y había algo que solo entendí después: ellas eran las dueñas de los rituales
 
 Yo crecí en la sociedad del rendimiento. Desde muy pequeño, como atleta y después en mi vida profesional, el camino era producir, competir, mejorar la marca. Hoy intento vivir de otra forma, con mis complejos y virtudes. Me refugio en los rituales y en las experiencias que me permiten compartir, donde el rendimiento ya no es ni el fin ni el camino.
 
-Lo que importa es la calidad y la profundidad del contacto con los otros, con mi familia y conmigo mismo, porque mucho de eso empieza por conocerse a sí mismo, como lo indicaba la máxima filosófica griega del Templo de Apolo en Delfos, y eso, amigos, implica y requiere enfrentarse a los dragones de nuestro interior y sin armadura...
+Lo que importa es la calidad y la profundidad del contacto con los otros, con mi familia y conmigo mismo, porque mucho de eso empieza por conocerse a sí mismo, como lo indicaba la máxima filosófica griega del Templo de Apolo en Delfos, y eso exige enfrentarse, sin armadura, a los dragones de nuestro interior.
 
 Esa sabiduría es la que la Biblia hebrea llamó Jokmá y su traducción griega, Sofía: la que estaba junto a Dios antes de la creación (Proverbios 8). Ellas eran, a su manera, las dueñas de la receta del kykeon, la bebida ritual de los misterios eleusinos que algunos investigadores creen enteógena, donde se aprendía a morir antes de morir, para nunca morir. Fue el complemento que le dio totalidad a la semilla del abuelo: el equilibrio entre los opuestos, hombre y mujer, oscuridad y luz.
 
@@ -86,4 +86,4 @@ Mientras Occidente se alejaba de esa raíz, otras tradiciones mantuvieron abiert
 
 No digo que todas estas tradiciones digan lo mismo. No lo dicen, y en cada capítulo señalaré dónde mi lectura no les hace justicia. Digo que todas sabían algo que nosotros olvidamos: que hay que bajar para volver con algo.
 
-Este libro quiere acercarse a esas tradiciones antiguas y sagradas, sobre todo de Occidente y de América, con algún contraste de Oriente. En América, además, la conquista añadió una herida propia a la escisión que hoy compartimos. Espero que estas tradiciones permitan al lector iniciar un camino de integración de su consciencia.
+Este libro quiere acercarse a esas tradiciones antiguas y sagradas, sobre todo de Occidente y de América, con algún contraste de Oriente. En América, además, la conquista añadió una herida propia a la escisión que hoy compartimos. Espero que estas tradiciones te permitan iniciar un camino de integración de tu consciencia.
