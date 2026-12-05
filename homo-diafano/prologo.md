@@ -1,6 +1,6 @@
 # El homo-diáfano: Prólogo
 
-> *La sabiduría no está arriba, en el rendimiento, ni tampoco en el firmamento: aparece cuando bajamos a lo que despreciamos y volvemos a la superficie más integrados con nuestra totalidad —diáfanos— en el contacto con los otros, con la naturaleza y con nosotros mismos.*
+> *La sabiduría no está arriba, en el firmamento, ni tampoco solo en la razón: aparece cuando bajamos a lo que despreciamos y volvemos a la superficie más integrados con nuestra totalidad —diáfanos— en el contacto con los otros, con la naturaleza y con nosotros mismos.*
 
 ## 1. La fogata
 
