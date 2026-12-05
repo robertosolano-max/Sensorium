@@ -1,5 +1,7 @@
 # El homo-diáfano: Prólogo
 
+> *La sabiduría no está arriba, en el rendimiento, ni tampoco en el firmamento: aparece cuando bajamos a lo que despreciamos y volvemos a la superficie más integrados con nuestra totalidad —diáfanos— en el contacto con los otros, con la naturaleza y con nosotros mismos.*
+
 ## 1. La fogata
 
 Eran los años 80, noches estrelladas y vientos alisios del norte soplaban y acariciaban nuestras siluetas en Playas del Coco mientras jugábamos alrededor de una fogata. Mi abuelo, el arqueólogo y antropólogo Carlos Aguilar, reunía a sus nietos mayores (mis primos y yo, el segundo retoño de doña Isabel, mi madre) y celebraba una especie de juego junto al mar, debajo del universo estelar infinito.

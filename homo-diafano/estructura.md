@@ -1,5 +1,7 @@
 # El homo-diáfano: Estructura general del libro
 
+**Epígrafe (abre el libro, antes del prólogo):** *La sabiduría no está arriba, en el rendimiento, ni tampoco en el firmamento: aparece cuando bajamos a lo que despreciamos y volvemos a la superficie más integrados con nuestra totalidad —diáfanos— en el contacto con los otros, con la naturaleza y con nosotros mismos.*
+
 **Tesis:** Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el homo diáfano.
 
 ## Parte I. La fractura
