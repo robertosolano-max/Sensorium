@@ -1,4 +1,4 @@
-# Contexto para el capítulo 1: la keynote *Holos*
+# Contexto: la keynote *Holos* (capítulo 1 y conexiones)
 
 **Fuente:** *Holos: el deporte de la persona íntegra. Cambio de paradigma: del embudo al círculo*. Keynote de Roberto Solano Aguilar en el Congreso Nacional del Deporte, noviembre de 2026 (presentación de 36 diapositivas con notas de orador).
 
@@ -54,8 +54,8 @@ Datos citados en la charla (Sports Medicine 2022–2024 y Science 2025):
 
 Línea de vida 1983–2026, en dos órbitas:
 
-- **Hacia afuera (logros y rendimiento), 1983–2014 y más:** nadar en Orosí (1983); Acana y selecciones (1983–93); triatlón y MTB (1993); Mundial junior (1995); se hace entrenador (1995); primera atleta olímpica (2000); Ohio State (2002); Australia y nace Hypoxic (2003); Aspire, Qatar (2005); equipo profesional (2007); Football Dreams (2009); plata panamericana (2011); Juegos de Londres (2012); Mundial de Brasil (2014); mejor equipo juvenil de América (2016–19); campeón mundial Xterra (2018).
-- **Hacia adentro (sentido y servicio), 2012–hoy:** Fundación CRS Endurance (2011); Sensorium (2012); filosofía (2013); Analytical Wellness (2017); cello (2020); Creative Academy (2021); premio AmCham (2025); deja la élite (2025); alquimia social (2026).
+- **Hacia afuera (logros y rendimiento), 1983–2018:** nadar en Orosí (1983); Acana y selecciones (1983–93); triatlón y MTB (1993); Mundial junior (1995); se hace entrenador (1995); primera atleta olímpica (2000); Ohio State (2002); Australia y nace Hypoxic (2003); Aspire, Qatar (2005); equipo profesional (2007); Football Dreams (2009); plata panamericana (2011); Juegos de Londres (2012); Mundial de Brasil (2014); mejor equipo juvenil de América (2016–19); campeón mundial Xterra (2018).
+- **Hacia adentro (sentido y servicio), 2011–hoy:** Fundación CRS Endurance (2011); Sensorium (2012); filosofía (2013); Analytical Wellness (2017); cello (2020); Creative Academy (2021); premio AmCham (2025); deja la élite (2025); alquimia social (2026).
 - **Hitos que dieron origen a otros:** el Mundial junior sin un entrenador que lo guiara dio origen a la Fundación; ser entrenador, a Sensorium; el equipo juvenil, a dejar la élite.
 - **Dos viajes que conviven:** «La pregunta era cómo rendir más. La respuesta fue medir» → «La pregunta pasó a ser para qué. La respuesta fue escuchar a la persona y servir.» Entre 2012 y 2014 vivió a la vez la cumbre del rendimiento y el inicio del viaje interior.
 - **Frase clave para el capítulo 1:** «En un embudo, habría "salido" del sistema dos veces. En un círculo, cada salida fue un regreso.»
@@ -64,7 +64,7 @@ Línea de vida 1983–2026, en dos órbitas:
 
 | Elemento de la charla | Capítulo del libro |
 | --- | --- |
-| Mirar y ver (Castaneda, *Una realidad aparte*): mirar es quedarse con lo que se mide; ver es percibir a la persona entera. | Cap. 2 (la mente mental frente a otras formas de percibir) |
+| Mirar y ver (Castaneda, *Una realidad aparte*): mirar es quedarse con lo que se mide; ver es percibir a la persona entera. | Cap. 2 (la estructura mental frente a otras formas de percibir) |
 | Sensorium y los cuatro elementos de Empédocles: aire (esfuerzo percibido y ventilación, *pneuma*), tierra (dolor muscular), fuego (ambiente), agua (mundo interno). Once años de datos, 1.108.800 sesiones, unos 200 atletas. | Cap. 3 (Empédocles) y cap. 7 (el entrenamiento como ritual) |
 | Principio 10 del método: «La percepción manda sobre el dispositivo.» | Cap. 2 (escena concreta: los datos frente a lo que siente el atleta) y cap. 7 |
 | *Ars totum requirit hominem*, máxima alquímica recogida por Jung (*Psicología y alquimia*, OC 12): el arte exige al ser humano entero; el atleta es a la vez el alquimista y la materia. | Cap. 6 (alquimia) |
