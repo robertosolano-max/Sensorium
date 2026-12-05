@@ -1,42 +1,42 @@
-# El homo-diáfano: prólogo corto
+# El homo-diáfano: Prólogo
 
 ## 1. La fogata
 
-Eran los años 80, noches estrelladas y vientos alisios del norte soplaban y acariciaban nuestras siluetas en Playas del Coco mientras jugábamos alrededor de una fogata. Mi abuelo, el arqueólogo y antropólogo Carlos Aguilar, reunía a sus nietos mayores (mis primos y el segundo retoño de doña Isabel) y celebraba una especie de juego junto al mar, debajo del universo estelar infinito.
+Eran los años 80, noches estrelladas y vientos alisios del norte soplaban y acariciaban nuestras siluetas en Playas del Coco mientras jugábamos alrededor de una fogata. Mi abuelo, el arqueólogo y antropólogo Carlos Aguilar, reunía a sus nietos mayores (mis primos y yo, el segundo retoño de doña Isabel, mi madre) y celebraba una especie de juego junto al mar, debajo del universo estelar infinito.
 
 Las ráfagas prometeicas nos daban la bienvenida, corríamos alrededor de los maderos rojizos y destellantes, y atestiguábamos su lección sobre las constelaciones y los astros, primero con Orión, luego la Osa Mayor y siempre terminaba alguna historia de las Pléyades.
 
-Como niños inquietos y fascinados por el evento, que celebramos todos los años religiosamente, corríamos sin parar en círculos, cantando y conjurando frases y expresiones aleatorias y erráticas, pero a la vez mágicas y fantásticas sobre el cosmos y los elementos de la naturaleza, testigos de nuestra locura provisional y del éxtasis de quien se acaba de comer algunos malvaviscos.
+Como niños inquietos y fascinados por el evento, que celebrábamos todos los años religiosamente, corríamos sin parar en círculos, cantando y conjurando frases y expresiones aleatorias y erráticas, pero a la vez mágicas y fantásticas sobre el cosmos y los elementos de la naturaleza, testigos de nuestra locura provisional y del éxtasis de quien se acaba de comer algunos malvaviscos.
 
 Lo que no sabíamos, y lo que hoy quiero creer, es que el viejo maestro, don Carlos, estaba haciendo una puesta en escena: un ritual como los que tanto documentó durante sus años junto a pueblos indígenas y comunidades originarias, y que plasmó en *Religión y magia* y en otros libros sobre el chamanismo en Costa Rica. Sembraba una semilla en nuestras vidas, una vía de iniciación, pero lo hacía con la complicidad del amor del abuelo por sus nietos.
 
-Muchos años después, leyendo a Empédocles, reconocí la receta y los ingredientes que utilizó durante esas noches de verano. El iatromantis iniciador, con el fuego como protagonista, el agua inconsciente del mar, la tierra arenosa y el viento empujado por Eolo desde el norte: la cuaternidad de elementos se juntaba con las fuerzas del amor y la discordia, y marcarían nuestros destinos por el resto de la eternidad.
+Muchos años después, leyendo a Empédocles, reconocí la receta y los ingredientes que utilizó durante esas noches de verano. El iatromantis iniciador, con el fuego como protagonista, el agua inconsciente del mar, la tierra arenosa y el viento que Bóreas empujaba desde el norte: la cuaternidad de elementos se juntaba con las fuerzas del amor y la discordia, y marcarían nuestros destinos por el resto de la eternidad.
 
 ## 2. Lo que entendí después de los cuarenta
 
-Como todo proceso biológico, la semilla tardó varias décadas en germinar. Antes hubo una vida dedicada al rendimiento físico y mental, como la de cualquier hijo de mi generación, en una sociedad volcada a la productividad y que Byung-Chul Han llama paliativa: una sociedad donde cada individuo se convierte en explotador de sí mismo. Vivimos anestesiados por la proyección de una realidad virtual generada por algoritmos, más cercana a la caverna que narraba Platón que a una experiencia genuina, de las que invitan a la totalidad y a la unidad.
+Como todo proceso biológico, la semilla tardó varias décadas en germinar. Antes hubo una vida dedicada al rendimiento físico y mental, como la de cualquier hijo de mi generación, en una sociedad volcada a la productividad, que Byung-Chul Han llama sociedad del rendimiento, donde cada individuo se convierte en explotador de sí mismo, y también paliativa, porque huye de todo dolor. Vivimos anestesiados por la proyección de una realidad virtual generada por algoritmos, más cercana a la caverna que narraba Platón que a una experiencia genuina, de las que invitan a la totalidad y a la unidad.
 
-Presente y atento, en la segunda mitad de mi vida, luego de haber combinado y explorado algunos de los ingredientes de la receta de mi niñez, y a través de una serie de técnicas y métodos ancestrales, algunos de ellos hoy estudiados por la ciencia, y cuya implementación, riesgos y beneficios serán explorados más adelante, he podido entender y experimentar las enseñanzas del abuelo Carlos.
+Presente y atento, en la segunda mitad de mi vida, luego de haber combinado y explorado algunos de los ingredientes de la receta de mi niñez, y a través de técnicas y métodos ancestrales (la respiración, la meditación, la oscuridad, el canto y, en contexto ritual, las plantas sagradas), algunos de ellos hoy estudiados por la ciencia, cuyos riesgos y beneficios exploro en el capítulo 8, he podido entender y experimentar las enseñanzas del abuelo Carlos.
 
 Las cenizas que el fuego de la fogata de mi niñez dejó impregnadas en mi cabello y mi consciencia son puentes que ahora me permiten registrar, por medio de estados de consciencia no ordinarios, que la realidad es más de lo que percibimos de forma ordinaria. Que hay maneras de acceder a otras partes de ella y su totalidad, y que lo que extraemos de allí sirve para algo muy concreto: vivir más livianos y conectar más con los otros, con la naturaleza y, sobre todo, con nosotros mismos.
 
 La luz que yo había buscado arriba, en las estrellas de Playas del Coco, no estaba solo arriba: también estaba abajo y adentro, como reza la tradición hermética: «como es arriba, es abajo».
 
-Tiempo después, luego de una sesión de imaginación activa, el método de Carl Jung para dejar que surjan espontáneamente del inconsciente imágenes con una gran carga emotiva y simbólica, y dialogar con ellas, dibujé una escena inefable. Una figura de luz con forma de huevo, un temenos o recinto sagrado donde se incuba la luz, se deja besar por una figura de sombra que viene del mar. La de luz tiene el corazón vacío; la de sombra lo sostiene, rojo y vivo, en la mano derecha. Varios hilos los unen. Ese dibujo está en el capítulo 3.
+Tiempo después, luego de una sesión de imaginación activa, el método de Carl Jung para dejar que surjan espontáneamente del inconsciente imágenes con una gran carga emotiva y simbólica, y dialogar con ellas, dibujé una escena inefable. Una figura de luz con forma de huevo, un temenos o recinto sagrado donde se incuba la luz, se deja besar por una figura de sombra que viene del mar. La de luz tiene el corazón vacío; la de sombra lo sostiene, rojo y vivo, en la mano derecha. Varios hilos los unen. Lo analizo en el capítulo 3.
 
 Lo menciono aquí porque fue la primera vez que entendí que la sombra no venía a quitarme nada, sino a devolverme algo precioso.
 
-<img src="media/figura-1-dibujo-original.jpg" title="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar." style="width:4.58333in;height:3.4375in" alt="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar." />
+<img src="media/figura-1-dibujo-original.jpg" title="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa." style="width:4.58333in;height:3.4375in" alt="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa." />
 
 **Figura 1.** *Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar.*
 
-<img src="media/figura-2-version-ia.jpg" title="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar)." style="width:4.58333in;height:2.5in" alt="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar)." />
+<img src="media/figura-2-version-ia.jpg" title="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor." style="width:4.58333in;height:2.5in" alt="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor." />
 
 **Figura 2.** *La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar).*
 
 ## 3. La otra mitad de la semilla
 
-Al estudiar la filosofía de culturas y escuelas del alma antigua, y al explorarme a mí mismo, comprendí que esa sabiduría no venía solo del fuego que cultivó mi abuelo, sino de un arquetipo que Jung llamaba Ánima. Venía de Isis, que recorre el mundo juntando los retazos de Osiris. Venía de Perséfone, que reina en el inframundo y sube cada primavera a la superficie, el mito que se celebraba en los misterios de Eleusis. Y, principalmente, venía de la energía de Eros de mi abuela y de mi madre, ¡mis Brujas!
+Al estudiar la filosofía de culturas y antiguas escuelas del alma, y al explorarme a mí mismo, comprendí que esa sabiduría no venía solo del fuego que cultivó mi abuelo, sino de un arquetipo que Jung llamaba Ánima. Venía de Isis, que recorre el mundo juntando los retazos de Osiris. Venía de Perséfone, que reina en el inframundo y sube cada primavera a la superficie, el mito que se celebraba en los misterios de Eleusis. Y, principalmente, venía de la energía de Eros de mi abuela y de mi madre, mis Brujas, como las llamo con todo el cariño.
 
 Durante el colegio almorzaba en casa de mis abuelos casi todos los días. Eran años de mucho estrés y de muchísimo entrenamiento como atleta. Mi abuelo estaba ahí, en su taller, como alquimista que trataba de transformar los elementos en oro. Mi abuela, al contrario, era mi refugio. Su sabiduría no venía de los libros; venía del amor. Amor expresado en su abrazo y sonrisa con que me recibía desde la puerta, su escucha atenta, su comida preparada con cariño, en su mirada cómplice mientras comía. Todo lo que hacía tenía la misma intención. Empédocles habría reconocido en ella la Philia (el Amor) sin necesidad de nombrarla.
 
@@ -48,7 +48,7 @@ Entre las dos aprendí que lo femenino no es solo ternura y suavidad: también e
 
 Ninguna de las dos necesitaba teorías. Su sabiduría trascendía cualquier profesión y cualquier estudio: era una sabiduría del vivir, del buen vivir, del compartir.
 
-Y había algo que solo entendí después: ellas eran las dueñas de los rituales. No siempre eran rituales religiosos; casi siempre eran más sencillos. Las comidas de familia, las reuniones en casa de mis abuelas, los momentos en que, como familia, podíamos habitar el tiempo en lugar de correr detrás de él. Ellas los convocaban, y sin ellas no habrían ocurrido. Hoy mi esposa es la heredera de esa tradición y la que permite que sigamos habitando el tiempo en familia juntos.
+Y había algo que solo entendí después: ellas eran las dueñas de los rituales. No siempre eran rituales religiosos; casi siempre eran más sencillos. Las comidas de familia, las reuniones en casa de mis dos abuelas, los momentos en que, como familia, podíamos habitar el tiempo en lugar de correr detrás de él. Ellas los convocaban, y sin ellas no habrían ocurrido. Hoy mi esposa es la heredera de esa tradición y la que permite que sigamos habitando el tiempo en familia juntos.
 
 Yo crecí en la sociedad del rendimiento. Desde muy pequeño, como atleta y después en mi vida profesional, el camino era producir, competir, mejorar la marca. Hoy intento vivir de otra forma, con mis complejos y virtudes. Me refugio en los rituales y en las experiencias que me permiten compartir, donde el rendimiento ya no es ni el fin ni el camino.
 
@@ -60,11 +60,11 @@ Quizá ese equilibrio sea el secreto que este libro intenta aclarar.
 
 ## 4. Job sobre la ceniza
 
-Ese vacío tiene un antecedente antiguo. Hace unos 25 siglos, el Libro de Job narró el drama de un hombre justo, íntegro, a quien nada le faltaba y que pierde todo, su familia, su salud y sus riquezas, y termina sentado medio moribundo en medio de la ceniza y del sterquilinio: en el estercolero.
+Ese vacío tiene un antecedente antiguo. Hace unos 25 siglos, el Libro de Job narró el drama de un hombre justo, íntegro, a quien nada le faltaba y que pierde todo, su familia, su salud y sus riquezas, y termina sentado casi moribundo en medio de la ceniza y del *sterquilinium*: en el estercolero.
 
 Los alquimistas europeos, hasta el siglo XVII, repetían que la piedra filosofal y su materia prima se encontraban en el estiércol, *in stercore invenitur*: en lo que todos despreciamos. En China, por otro camino, la alquimia interior decía algo emparentado. Quizá los alquimistas pensaban en Job; quizá no, pero la coincidencia vale la pena. El tesoro no está donde lo buscamos: la respuesta está donde caímos.
 
-En el capítulo 28, Job hace la pregunta que te hará este libro: ¿dónde se hallará la sabiduría? «El abismo dice: No está en mí; y el mar dijo: Ni conmigo» (Job 28:14, Reina-Valera 1960). Y el capítulo cierra con su propia respuesta: «el temor del Señor es la sabiduría» (Job 28:28). Si hay que bajar para encontrarla, ¿por qué el abismo lo niega?
+En el capítulo 28, Job hace la pregunta que te hará este libro: ¿dónde se hallará la sabiduría? «El abismo dice: No está en mí; y el mar dijo: Ni conmigo» (Job 28:14, Reina-Valera 1960). Y el capítulo cierra con la respuesta que Dios da al hombre: «He aquí que el temor del Señor es la sabiduría» (Job 28:28). Si hay que bajar para encontrarla, ¿por qué el abismo lo niega?
 
 *El secreto de la Flor de Oro*, un tratado chino de alquimia interior del siglo XVII que Occidente conoció por la traducción de Richard Wilhelm y el comentario de Jung, diría que el abismo tiene razón: la sabiduría no está en él como un objeto que se encuentra. La has estado buscando con *shishen*, el espíritu consciente o mente discursiva, y no con *yuanshen*, el espíritu original. Este libro pretende, en buena parte, proponerte dónde explorar esa respuesta.
 
@@ -78,7 +78,7 @@ Esa misma vacuidad la experimentamos todos en la sociedad del rendimiento, y aun
 
 El filósofo Jean Gebser ofrece un mapa que me ayudó a no caer en la nostalgia. Habla de cinco estructuras de la consciencia: arcaica, mágica, mítica, mental e integral. No son etapas que se dejan atrás como peldaños; pueden convivir en cada uno de nosotros. La mágica sigue viva en el ritmo, el cuerpo y el rito. La mítica, en los relatos que nos dan sentido y los rituales. La mental, en la razón que me permite escribir este libro. Cada estructura tiene un tiempo fecundo y un tiempo de agotamiento, y para Gebser lo que hoy vivimos es el agotamiento de la mental: una razón que, al querer gobernarlo todo, perdió el contacto con su raíz.
 
-Por eso este libro no propone regresar a un pasado mejor. Los mundos antiguos también tuvieron miedo, violencia y dogma. Propone otra cosa, que Gebser llamó lo integral: volver transparentes las capas que ya somos, para que la razón deje de estar sola. No un nuevo superhombre nietzscheano que se impone, sino un ser humano que deja pasar la luz: un HOMO DIÁFANO.
+Por eso este libro no propone regresar a un pasado mejor. Los mundos antiguos también tuvieron miedo, violencia y dogma. Propone otra cosa, que Gebser llamó lo integral y cuya marca es la diafanidad: volver transparentes las capas que ya somos, para que la razón deje de estar sola. No la autosuperación solitaria del superhombre nietzscheano, sino un ser humano que deja pasar la luz: un HOMO DIÁFANO.
 
 ## 6. Las tradiciones que no cerraron la puerta
 
