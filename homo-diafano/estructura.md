@@ -28,6 +28,8 @@
 
 **Principio de método (palabras del autor):** «No quiero acomodarme como Procusto […] se asemejan. Es una hipótesis, pero no son exactas, no tienen por qué coincidir perfectamente.»
 
+**La familia (decisiones del autor, dictadas y sin editar):** «María Cristina de Dinora, mis abuelas, tal vez las podría llamar a las dos para que no queden sin ser mencionado. Yo me encargo de manejar el término filia y eros como yo quiera. No quiero nuevamente cercenar o circunscribir esos términos a conceptos estrictos. El concepto de procusto creo que lo vamos a usar mucho para esto, así que así los voy a mantener. Se quedamos con el nombre de Frank y no vamos a ponerle el apellido, entonces puede ser perfectamente, es verdad, es verídico, se llama Frank, pero no quiero decir más detalles para que nadie más sepa al respecto.» Por confirmar: si «María Cristina de Dinora» es el dictado de «María Cristina y Dinora».
+
 ## Línea personal: anécdotas por época
 
 Decisión del autor: los capítulos centrales ya están definidos. Las anécdotas no son capítulos; son ejemplos de la transformación del autor en distintas épocas, que pueden abrir un capítulo o ilustrar su tema. Esta tabla solo ordena lo que el autor ya contó; la asignación a capítulos es provisional.
