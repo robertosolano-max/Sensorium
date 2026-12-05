@@ -1,8 +1,8 @@
-# El homo-diáfano: Estructura general del libro
+# El Homo Diáfano: Estructura general del libro
 
 **Epígrafe (abre el libro, antes del prólogo):** *La sabiduría no está arriba, en el firmamento, ni tampoco solo en la razón: aparece cuando bajamos a lo que despreciamos y volvemos a la superficie más integrados con nuestra totalidad —diáfanos— en el contacto con los otros, con la naturaleza y con nosotros mismos.*
 
-**Tesis:** Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el homo diáfano.
+**Tesis:** Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el Homo Diáfano.
 
 ## Parte I. La fractura
 
@@ -56,4 +56,4 @@
 ### Capítulo 9. El Homo Diáfano: Habitar el tiempo y los rituales cotidianos
 - **Ancla biográfica:** El regreso a lo sencillo: la esposa como heredera de los rituales familiares, la mesa compartida y la decisión de vivir más liviano fuera de la tiranía del rendimiento. Y una forma nueva de entrenar, fuera del embudo: el atleta como ser humano y no como producto.
 - **Eje conceptual:** Síntesis final entre Gebser, Jung y Kingsley (*Catafalque*): el paso del Übermensch nietzscheano al Homo Diáfano. Por qué toda katábasis solo se valida en la superficie, en la calidad del contacto con los otros, con la naturaleza y con uno mismo.
-- **Límites de esta lectura:** La síntesis es del autor, no de Gebser, Jung ni Kingsley. Kingsley, en *Catafalque*, desconfía justamente de usar a Jung para mejorar la propia vida, y este capítulo debe responderle en lugar de usarlo como respaldo. «Homo diáfano» es una expresión propia, construida a partir de la diafanidad de Gebser, y la lectura del superhombre de Nietzsche aquí es necesariamente simplificada.
+- **Límites de esta lectura:** La síntesis es del autor, no de Gebser, Jung ni Kingsley. Kingsley, en *Catafalque*, desconfía justamente de usar a Jung para mejorar la propia vida, y este capítulo debe responderle en lugar de usarlo como respaldo. «Homo Diáfano» es una expresión propia, construida a partir de la diafanidad de Gebser, y la lectura del superhombre de Nietzsche aquí es necesariamente simplificada.

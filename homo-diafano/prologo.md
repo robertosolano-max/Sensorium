@@ -1,4 +1,4 @@
-# El homo-diáfano: Prólogo
+# El Homo Diáfano: Prólogo
 
 > *La sabiduría no está arriba, en el firmamento, ni tampoco solo en la razón: aparece cuando bajamos a lo que despreciamos y volvemos a la superficie más integrados con nuestra totalidad —diáfanos— en el contacto con los otros, con la naturaleza y con nosotros mismos.*
 
@@ -14,7 +14,7 @@ Lo que no sabíamos, y lo que hoy quiero creer, es que el viejo maestro, don Car
 
 Muchos años después, leyendo a Empédocles, reconocí la receta y los ingredientes que utilizó durante esas noches de verano. El iatromantis iniciador, con el fuego como protagonista, el agua inconsciente del mar, la tierra arenosa y el viento que Bóreas empujaba desde el norte: la cuaternidad de elementos se juntaba con las fuerzas del amor y la discordia, y marcarían nuestros destinos por el resto de la eternidad.
 
-Este libro cuenta cómo germinó esa semilla y lo que me enseñó. Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el homo diáfano.
+Este libro cuenta cómo germinó esa semilla y lo que me enseñó. Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. Ese regreso es lo que llamo el Homo Diáfano.
 
 ## 2. Lo que entendí después de los cuarenta
 
@@ -82,7 +82,7 @@ Esa misma vacuidad la experimentamos todos en la sociedad del rendimiento, y aun
 
 El filósofo Jean Gebser ofrece un mapa que me ayudó a no caer en la nostalgia. Habla de cinco estructuras de la consciencia: arcaica, mágica, mítica, mental e integral. No son etapas que se dejan atrás como peldaños; pueden convivir en cada uno de nosotros. La mágica sigue viva en el ritmo, el cuerpo y el rito. La mítica, en los relatos que nos dan sentido y los rituales. La mental, en la razón que me permite escribir este libro. Cada estructura tiene un tiempo fecundo y un tiempo de agotamiento, y para Gebser lo que hoy vivimos es el agotamiento de la mental: una razón que, al querer gobernarlo todo, perdió el contacto con su raíz.
 
-Por eso este libro no propone regresar a un pasado mejor. Los mundos antiguos también tuvieron miedo, violencia y dogma. Propone otra cosa, que Gebser llamó lo integral y cuya marca es la diafanidad: volver transparentes las capas que ya somos, para que la razón deje de estar sola. No la autosuperación solitaria del superhombre nietzscheano, sino un ser humano que deja pasar la luz: un HOMO DIÁFANO.
+Por eso este libro no propone regresar a un pasado mejor. Los mundos antiguos también tuvieron miedo, violencia y dogma. Propone otra cosa, que Gebser llamó lo integral y cuya marca es la diafanidad: volver transparentes las capas que ya somos, para que la razón deje de estar sola. No la autosuperación solitaria del superhombre nietzscheano, sino un ser humano que deja pasar la luz: un Homo Diáfano.
 
 ## 6. Las tradiciones que no cerraron la puerta
 
