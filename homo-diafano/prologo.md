@@ -26,11 +26,11 @@ Tiempo después, luego de una sesión de imaginación activa, término acuñado 
 
 Lo menciono aquí porque fue la primera vez que entendí que la sombra obscura no venía a quitarme nada, sino a devolverme algo precioso.
 
-<img src="media/03736009f708d72f013d2dffea694eda34d4f58e.jpg" title="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar." style="width:4.58333in;height:3.4375in" alt="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar." />
+<img src="media/figura-1-dibujo-original.jpg" title="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar." style="width:4.58333in;height:3.4375in" alt="Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar." />
 
 **Figura 1.** *Dibujo original del autor, hecho a mano tras una sesión de imaginación activa. Roberto Solano Aguilar.*
 
-<img src="media/a8deaae5e507c680bbb334976674e74987748ed6.jpg" title="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar)." style="width:4.58333in;height:2.5in" alt="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar)." />
+<img src="media/figura-2-version-ia.jpg" title="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar)." style="width:4.58333in;height:2.5in" alt="La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar)." />
 
 **Figura 2.** *La misma escena, generada con inteligencia artificial a partir del dibujo original, con fines ilustrativos y didácticos, dadas las pobres habilidades plásticas del autor (Roberto Solano Aguilar).*
 
