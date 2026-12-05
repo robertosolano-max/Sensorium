@@ -4,6 +4,8 @@
 
 **Tesis:** Vivimos dentro de un embudo que convierte a las personas en productos. Las tradiciones del descenso nos enseñan a salir de él: bajar a la sombra, recuperar lo que reprimimos y volver a la fogata, al círculo donde todos ganan. A quien hace ese regreso lo llamo Homo Diáfano.
 
+**Columna del libro (palabras del autor, sin editar):** «El embudo y el círculo. El círculo lo que denota es totalidad, es justamente esa integración con el mundo inconsciente, con ese conocimiento del inframundo para llevarlo al mundo consciente. El ofrecer una posibilidad circular en los programas y a lo social es justamente de que a las personas se les vea por su totalidad como seres humanos, por sus errores, sus defectos, sus sombras, y se les ofrezca oportunidades totales y no simplemente se premie el mérito en cada una de las etapas como lo haría un embudo. Ahí es donde se unen las dos.»
+
 ## Parte I. La fractura
 
 ### Capítulo 1. Job sobre la ceniza y la sociedad del rendimiento
